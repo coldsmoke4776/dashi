@@ -1,0 +1,27 @@
+# --- Node / Frontend ---
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.production
+
+# --- Python / Backend ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+.env
+.env.local
+
+# --- Ollama Models (NEVER COMMIT) ---
+*.bin
+*.gguf
+modelfiles/
+ollama/
+
+# --- MacOS Noise ---
+.DS_Store
+*.DS_Store

@@ -1,0 +1,49 @@
+Dashi Ramen License (MIT Variant)
+---------------------------------
+
+Preamble:
+
+This project — Dashi — was created primarily as a vehicle for experimenting 
+with AI-assisted programming, local LLMs, Stockfish integration, ramen-themed UI, 
+and the general chaos of trying to teach a computer how to teach chess.
+
+It is not intended for production use, military deployment, deep-sea exploration, 
+financial advising, high-frequency trading, relationship counseling, or anything 
+else that would require an adult in the room.
+
+If you learn something, have fun, improve it, break it, remix it, or make a 
+spicier version, you have my blessing. Just don’t sue me if your GPU melts 
+or your bishop suddenly forgets how diagonal movement works.
+
+Also for anyone wondering about the name, it's just a dumb pun on Stockfish.
+Stockfish > FishStock > Dashi is fish stock.
+
+With that said, here’s the actual license:
+
+-----------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2024 Matthew Twells
+
+Permission is hereby granted, free of charge, to any person obtaining a copy 
+of this software and associated documentation files (the "Software"), to deal 
+in the Software without restriction, including without limitation the rights 
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell 
+copies of the Software, and to permit persons to whom the Software is 
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in 
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, 
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE 
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER 
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING 
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS 
+IN THE SOFTWARE.
+
+-----------------------------------------------------------------------
+
+Slurp responsibly.
